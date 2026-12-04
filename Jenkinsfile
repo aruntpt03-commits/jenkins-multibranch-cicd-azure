@@ -25,6 +25,7 @@ pipeline{
             stage('Test') {
                 steps {
                     echo 'Running Unit Tests'
+                    sh 'mvn -B test'
                 }
             }
 
