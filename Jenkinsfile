@@ -32,6 +32,7 @@ pipeline{
             stage('Package') {
                 steps {
                     echo 'Packaging Application'
+                    sh 'mvn -B package -DskipTests'
                 }
             }
 
