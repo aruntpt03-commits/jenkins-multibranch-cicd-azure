@@ -12,6 +12,7 @@ pipeline{
             stage('Compile') {
                 steps {
                     echo 'Compiling Java Application'
+                    sh 'mvn -B clean compile'
                 }
             }
 
